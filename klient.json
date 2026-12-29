@@ -1,1 +1,10 @@
-{"nazwa":"1.9.5","wersja":[1,9,5],"wydanie":"https://github.com/czarneckimarcin94-byte/wielkopolis-klient-pc/releases/tag/v1.9.5"}
+{
+  "nazwa": "1.9.6",
+  "wersja": [
+    1,
+    9,
+    6
+  ],
+  "wydanie": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/tag/klient-v1.9.6",
+  "pobierz": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/download/klient-v1.9.6/WIELKOPOLIS-Klient-Setup-v1.9.6.exe"
+}
