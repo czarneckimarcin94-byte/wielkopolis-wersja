@@ -1,10 +1,11 @@
 {
-  "nazwa": "1.9.44",
+  "nazwa": "1.9.45",
   "wersja": [
     1,
     9,
-    44
+    45
   ],
-  "wydanie": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/tag/klient-v1.9.44",
-  "pobierz": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/download/klient-v1.9.44/WIELKOPOLIS-Klient-Setup-v1.9.44.exe"
+  "wydanie": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/tag/klient-v1.9.45",
+  "pobierz": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/download/klient-v1.9.45/WIELKOPOLIS-Klient-Setup-v1.9.45.exe",
+  "pobierz_zip": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/download/klient-v1.9.45/WIELKOPOLIS-Klient-v1.9.45.zip"
 }
