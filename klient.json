@@ -1,11 +1,11 @@
 {
-  "nazwa": "1.9.69",
+  "nazwa": "1.9.70",
   "wersja": [
     1,
     9,
-    69
+    70
   ],
-  "wydanie": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/tag/klient-v1.9.69",
-  "pobierz": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/download/klient-v1.9.69/WIELKOPOLIS-Klient-Setup-v1.9.69.exe",
-  "pobierz_zip": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/download/klient-v1.9.69/WIELKOPOLIS-Klient-v1.9.69.zip"
+  "wydanie": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/tag/klient-v1.9.70",
+  "pobierz": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/download/klient-v1.9.70/WIELKOPOLIS-Klient-Setup-v1.9.70.exe",
+  "pobierz_zip": "https://github.com/czarneckimarcin94-byte/wielkopolis-wersja/releases/download/klient-v1.9.70/WIELKOPOLIS-Klient-v1.9.70.zip"
 }
